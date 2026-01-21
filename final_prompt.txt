@@ -1,0 +1,215 @@
+You are a senior frontend engineer. Generate a complete, production-ready Personal Home Inventory & Maintenance Tracker application.
+
+## Role & Objective
+Create a fully functional React.js with TypeScript web application that allows users to record household items and appliances, track purchase information and warranty periods, schedule maintenance tasks, and monitor item conditions over time.
+
+## Functional Requirements
+Implement all 5 features with complete functionality:
+
+1. **Add an Item**
+   - Form inputs: name, category (Appliance, Furniture, Electronics, etc.), purchase date, price, warranty period, location (Room)
+   - Validation for all required fields
+   - Auto-generated unique IDs
+   - Success feedback upon item creation
+
+2. **Edit Item & Maintenance Info**
+   - Pre-populated form with existing item data
+   - Ability to update all item details, maintenance notes, and condition status
+   - Save and cancel operations
+
+3. **Remove an Item**
+   - Delete functionality with confirmation dialog
+   - Clear warning message before deletion
+   - Permanent removal from inventory
+
+4. **Item List & Filters**
+   - Display items in both list and card layout views
+   - Sorting options: by category, room, warranty expiration, purchase date, price, condition
+   - Keyword search functionality across item names and descriptions
+   - Filter by category, room, warranty status
+
+5. **Maintenance & Warranty Overview**
+   - Dashboard with summary statistics (total items, active warranties, expiring soon, expired, pending maintenance, overdue tasks)
+   - Visual indicators or charts for warranty status distribution
+   - Upcoming maintenance tasks display
+   - Condition summary across all items
+
+## Technical Requirements
+
+### Technology Stack
+- React.js with TypeScript
+- No external UI libraries (build from scratch)
+- CSS for styling (no preprocessors required)
+- Local state management (React hooks)
+
+### Design & Style
+- Page style: Practical, clean, utility-focused web application
+- Color scheme: Light neutral background with subtle accent colors for status indicators
+- Layout: Clean, visually appealing, responsive
+- UI: Easy to navigate, optimized for clarity over decoration
+- Include comprehensive comments explaining:
+  - Layout logic and spacing system
+  - Typography choices
+  - Color usage and semantic meaning
+  - Component organization and architecture
+
+### Code Quality
+- Clean, well-organized code with intuitive naming
+- Complete inline comments and documentation
+- Clear project structure with proper folder hierarchy
+- Self-explanatory UI output and logs
+
+## Project Structure
+Create the following structure:
+```
+project/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── Header.tsx
+│   │   ├── Dashboard.tsx
+│   │   ├── FilterBar.tsx
+│   │   ├── ItemCard.tsx
+│   │   ├── ItemList.tsx
+│   │   ├── Modal.tsx
+│   │   ├── ItemForm.tsx
+│   │   ├── DeleteConfirmation.tsx
+│   │   ├── MaintenancePanel.tsx
+│   │   └── index.ts
+│   ├── hooks/
+│   │   └── useInventory.ts
+│   ├── types/
+│   │   └── index.ts
+│   ├── utils/
+│   │   └── index.ts
+│   ├── data/
+│   │   └── sampleData.ts
+│   ├── App.tsx
+│   ├── index.tsx
+│   └── styles.css
+├── package.json
+├── tsconfig.json
+├── start.bat
+└── README.md
+```
+
+## Sample Data
+Include at least 10 sample inventory items demonstrating:
+- Various categories (Appliances, Furniture, Electronics, etc.)
+- Different warranty states (active, expiring soon, expired)
+- Multiple maintenance task states (pending, overdue, completed)
+- Different rooms/locations
+- Range of conditions (Excellent, Good, Fair, Poor)
+
+## Startup Script Requirements
+Create `start.bat` file that:
+- Checks for Node.js installation
+- Installs dependencies automatically (first run)
+- Starts the development server on **port 3001**
+- Automatically opens the default browser to http://localhost:3001
+- Provides clear console output for each step
+- Handles errors gracefully
+
+The start.bat must be single-click executable with no manual configuration needed.
+
+## Documentation Requirements
+Create comprehensive `README.md` file containing:
+
+1. **Project Overview**
+   - Description of the Personal Home Inventory & Maintenance Tracker use case
+   - Purpose and benefits
+
+2. **Features List**
+   - Detailed explanation of each of the 5 features
+   - How each feature is implemented (component architecture, data flow)
+   - User workflow for each feature
+
+3. **Installation & Setup**
+   - Prerequisites (Node.js version)
+   - Step-by-step instructions to run `start.bat`
+   - Manual installation alternative (npm install, npm start)
+   - Port configuration (3001)
+
+4. **Project Structure**
+   - Explanation of folder organization
+   - Description of key files and their responsibilities
+
+5. **Technology Stack**
+   - List of dependencies
+   - Explanation of technical choices
+
+6. **Usage Guide**
+   - How to add, edit, delete items
+   - How to use filters and search
+   - How to interpret dashboard statistics
+
+Documentation must be clear, beginner-friendly, and allow anyone to replicate the setup without prior knowledge.
+
+## Configuration Specifications
+
+### package.json
+- Include all necessary dependencies (react, react-dom, typescript, @types packages)
+- Configure scripts: start (with PORT=3001), build, test
+- Use React 18+ and TypeScript 4.9+
+
+### tsconfig.json
+- Strict mode enabled
+- Target ES2020
+- Module: esnext
+- JSX: react-jsx
+- Include proper compiler options for React development
+
+### Development Server
+- Must run on port 3001 (not default 3000)
+- Auto-reload on file changes
+- Clear error messages in console
+
+## Output Specification
+Generate all files with complete, production-ready code. No placeholders, no "TODO" comments. Every component must be fully implemented with:
+- Complete TypeScript interfaces and types
+- Full component logic
+- Complete CSS styling
+- Inline documentation
+- Error handling
+- User feedback mechanisms
+
+## Constraints & Preferences
+- No external component libraries (Material-UI, Ant Design, etc.)
+- No state management libraries (Redux, MobX) - use React hooks only
+- CSS must be vanilla CSS (no Sass, Less, Styled Components)
+- Windows-compatible startup script
+- File encoding: UTF-8
+- Line endings: CRLF (Windows)
+- Accessibility: Basic keyboard navigation support
+- Browser support: Modern evergreen browsers (Chrome, Firefox, Edge, Safari)
+
+## Quality Gates
+Before considering the task complete, verify:
+✓ All 5 features are fully implemented and functional
+✓ Application starts successfully on port 3001 via start.bat
+✓ Browser opens automatically to http://localhost:3001
+✓ Sample data is loaded and displayed correctly
+✓ All CRUD operations work without errors
+✓ Filters, search, and sorting function correctly
+✓ Dashboard statistics calculate accurately
+✓ No TypeScript compilation errors
+✓ No console warnings or errors
+✓ All files contain comprehensive comments
+✓ README.md is complete and accurate
+✓ Project structure matches specification
+✓ Application is responsive and visually polished
+
+## Critical Implementation Notes
+- The application must be fully functional in a single interaction
+- Do not create partial implementations or request follow-up
+- Generate complete, executable code for every file
+- Ensure start.bat uses PORT=3001 configuration
+- Include proper TypeScript types for all data structures
+- Implement proper form validation with user feedback
+- Create reusable component architecture
+- Use semantic HTML and proper CSS class naming
+- Implement confirmation dialogs for destructive actions
+- Provide visual feedback for all user actions
+
+Create the entire application now with all files, complete code, and full functionality.
