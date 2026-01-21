@@ -1,0 +1,40 @@
+You are a senior frontend engineer. Please generate a complete UI Case sample according to the following requirements:
+
+1. Real-world Use Case: Personal Home Inventory & Maintenance Tracker
+A user can record household items and appliances, track purchase information and warranty periods, schedule maintenance tasks, and monitor the condition of items over time.
+
+2. Functional Requirements: Implement the following 5 features:
+   (1) Add an Item
+       Users can add a household item with name, category (Appliance, Furniture, Electronics, etc.), purchase date, price, warranty period, and location (Room).
+   (2) Edit Item & Maintenance Info
+       Users can update item details, maintenance notes, or condition status.
+   (3) Remove an Item
+       Users can delete an item from the inventory with a confirmation dialog.
+   (4) Item List & Filters
+       Display items in a list or card layout with sorting by category, room, or warranty expiration, and keyword search.
+   (5) Maintenance & Warranty Overview
+       Show upcoming maintenance tasks, expiring warranties, and summary statistics through simple visual indicators or charts.
+
+3. Technical Requirements:
+   - Programming language: React.js (with TypeScript)
+   - Page style: Practical, clean, and utility-focused web application
+   - Layout should be clean and visually appealing, with an overall color tone of light neutral background and subtle accent colors for status indicators.
+   - UI should be responsive, easy to navigate, and optimized for clarity over decoration.
+   - Include comments or documentation explaining layout logic, spacing system, typography choices, color usage, and component organization.
+
+4. Startup Script:
+   - Generate a `start.bat` file that can start the project on Windows with a single click or command and automatically open the default browser to view the page.
+   - Ensure the startup process is simple, with no hidden dependencies or complex configuration.
+
+5. Documentation:
+   - Generate a `README.md` file containing:
+     - Project overview and real-world use case.
+     - List of features and explanation of how each feature is implemented.
+     - Instructions on how to run `start.bat` to view the UI.
+     - Any dependency installation or environment requirements (if applicable).
+   - Documentation should be clear and easy to follow so anyone can replicate the setup.
+
+6. Additional Requirements:
+   - Code should be clean, with intuitive naming and complete comments.
+   - UI output and test logs should be self-explanatory.
+   - Use a clear project structure.
